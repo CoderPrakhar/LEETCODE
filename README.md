@@ -25,6 +25,7 @@
 | [0238-product-of-array-except-self](https://github.com/CoderPrakhar/LEETCODE/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/CoderPrakhar/LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
 | [0410-split-array-largest-sum](https://github.com/CoderPrakhar/LEETCODE/tree/master/0410-split-array-largest-sum) |
+| [0414-third-maximum-number](https://github.com/CoderPrakhar/LEETCODE/tree/master/0414-third-maximum-number) |
 | [0493-reverse-pairs](https://github.com/CoderPrakhar/LEETCODE/tree/master/0493-reverse-pairs) |
 | [0494-target-sum](https://github.com/CoderPrakhar/LEETCODE/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/CoderPrakhar/LEETCODE/tree/master/0496-next-greater-element-i) |
@@ -270,6 +271,7 @@
 | ------- |
 | [0075-sort-colors](https://github.com/CoderPrakhar/LEETCODE/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/CoderPrakhar/LEETCODE/tree/master/0148-sort-list) |
+| [0414-third-maximum-number](https://github.com/CoderPrakhar/LEETCODE/tree/master/0414-third-maximum-number) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/CoderPrakhar/LEETCODE/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1051-height-checker](https://github.com/CoderPrakhar/LEETCODE/tree/master/1051-height-checker) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/CoderPrakhar/LEETCODE/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
