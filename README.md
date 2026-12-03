@@ -328,6 +328,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/CoderPrakhar/LEETCODE/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/CoderPrakhar/LEETCODE/tree/master/0155-min-stack) |
+| [0173-binary-search-tree-iterator](https://github.com/CoderPrakhar/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
 | [0496-next-greater-element-i](https://github.com/CoderPrakhar/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [2104-sum-of-subarray-ranges](https://github.com/CoderPrakhar/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
@@ -343,6 +344,7 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/CoderPrakhar/LEETCODE/tree/master/0155-min-stack) |
+| [0173-binary-search-tree-iterator](https://github.com/CoderPrakhar/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0460-lfu-cache](https://github.com/CoderPrakhar/LEETCODE/tree/master/0460-lfu-cache) |
 ## Tree
@@ -352,6 +354,7 @@
 | [0101-symmetric-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/CoderPrakhar/LEETCODE/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/CoderPrakhar/LEETCODE/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0173-binary-search-tree-iterator](https://github.com/CoderPrakhar/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
 | [0222-count-complete-tree-nodes](https://github.com/CoderPrakhar/LEETCODE/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/CoderPrakhar/LEETCODE/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -370,6 +373,7 @@
 | [0101-symmetric-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/CoderPrakhar/LEETCODE/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/CoderPrakhar/LEETCODE/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0173-binary-search-tree-iterator](https://github.com/CoderPrakhar/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
 | [0222-count-complete-tree-nodes](https://github.com/CoderPrakhar/LEETCODE/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/CoderPrakhar/LEETCODE/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -406,6 +410,7 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0098-validate-binary-search-tree) |
+| [0173-binary-search-tree-iterator](https://github.com/CoderPrakhar/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/CoderPrakhar/LEETCODE/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/CoderPrakhar/LEETCODE/tree/master/0450-delete-node-in-a-bst) |
@@ -419,4 +424,8 @@
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Iterator
+|  |
+| ------- |
+| [0173-binary-search-tree-iterator](https://github.com/CoderPrakhar/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
 <!---LeetCode Topics End-->
