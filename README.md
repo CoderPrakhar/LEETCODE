@@ -76,6 +76,7 @@
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/CoderPrakhar/LEETCODE/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/CoderPrakhar/LEETCODE/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
+| [1339-maximum-product-of-splitted-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/1339-maximum-product-of-splitted-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/CoderPrakhar/LEETCODE/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2596-check-knight-tour-configuration](https://github.com/CoderPrakhar/LEETCODE/tree/master/2596-check-knight-tour-configuration) |
@@ -385,6 +386,7 @@
 | [0958-check-completeness-of-a-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/CoderPrakhar/LEETCODE/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/CoderPrakhar/LEETCODE/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
+| [1339-maximum-product-of-splitted-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/1339-maximum-product-of-splitted-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/CoderPrakhar/LEETCODE/tree/master/2236-root-equals-sum-of-children) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/CoderPrakhar/LEETCODE/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
@@ -411,6 +413,7 @@
 | [0958-check-completeness-of-a-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/CoderPrakhar/LEETCODE/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/CoderPrakhar/LEETCODE/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
+| [1339-maximum-product-of-splitted-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/1339-maximum-product-of-splitted-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/CoderPrakhar/LEETCODE/tree/master/2236-root-equals-sum-of-children) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/CoderPrakhar/LEETCODE/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
