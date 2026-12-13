@@ -79,6 +79,7 @@
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/1339-maximum-product-of-splitted-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/CoderPrakhar/LEETCODE/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [2415-reverse-odd-levels-of-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 | [2596-check-knight-tour-configuration](https://github.com/CoderPrakhar/LEETCODE/tree/master/2596-check-knight-tour-configuration) |
 ## Breadth-First Search
 |  |
@@ -94,6 +95,7 @@
 | [1448-count-good-nodes-in-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1609-even-odd-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/1609-even-odd-tree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/CoderPrakhar/LEETCODE/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [2415-reverse-odd-levels-of-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 | [2596-check-knight-tour-configuration](https://github.com/CoderPrakhar/LEETCODE/tree/master/2596-check-knight-tour-configuration) |
 ## Matrix
 |  |
@@ -392,6 +394,7 @@
 | [1609-even-odd-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/1609-even-odd-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/CoderPrakhar/LEETCODE/tree/master/2236-root-equals-sum-of-children) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/CoderPrakhar/LEETCODE/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [2415-reverse-odd-levels-of-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -420,6 +423,7 @@
 | [1609-even-odd-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/1609-even-odd-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/CoderPrakhar/LEETCODE/tree/master/2236-root-equals-sum-of-children) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/CoderPrakhar/LEETCODE/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [2415-reverse-odd-levels-of-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Counting
 |  |
 | ------- |
