@@ -9,60 +9,40 @@
  *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
  */
-
 class Solution {
 public:
     bool isEvenOddTree(TreeNode* root) {
-        if(root == NULL) return true;
-
-        queue<TreeNode*> q;
+        queue<TreeNode* >q;
         q.push(root);
 
-        int level = 0;
-
-        while(!q.empty()) {
-            int n = q.size();
-
+        bool even_level = true;
+        while(!q.empty()){
+            int n= q.size();
             int prev;
+            if(even_level) prev = INT_MIN;
+            else prev = INT_MAX;
 
-            if(level % 2 == 0) {
-                prev = INT_MIN;
-            }
-            else {
-                prev = INT_MAX;
-            }
-
-            for(int i = 0; i < n; i++) {
-                TreeNode* node = q.front();
+            while(n--){
+                TreeNode* curr = q.front();
                 q.pop();
 
-                int val = node->val;
-
-                if(level % 2 == 0) {
-                    if(val % 2 == 0 || val <= prev) {
-                        return false;
-                    }
+                if(even_level  && (curr->val %2 == 0 || curr->val<=prev)){
+                    return false;
                 }
-                else {
-                    if(val % 2 != 0 || val >= prev) {
-                        return false;
-                    }
+                if(!even_level && (curr->val %2 != 0 || curr->val>=prev)){
+                    return false;
                 }
-
-                prev = val;
-
-                if(node->left) {
-                    q.push(node->left);
+                prev = curr->val;
+                if(curr->left){
+                    q.push(curr->left);
                 }
-
-                if(node->right) {
-                    q.push(node->right);
+                if(curr->right){
+                    q.push(curr->right);
                 }
             }
 
-            level++;
+            even_level = !even_level;
         }
-
         return true;
     }
 };
