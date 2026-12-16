@@ -72,6 +72,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/CoderPrakhar/LEETCODE/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0547-number-of-provinces](https://github.com/CoderPrakhar/LEETCODE/tree/master/0547-number-of-provinces) |
 | [0623-add-one-row-to-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0623-add-one-row-to-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/CoderPrakhar/LEETCODE/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0662-maximum-width-of-binary-tree) |
@@ -89,6 +90,7 @@
 | [0101-symmetric-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/CoderPrakhar/LEETCODE/tree/master/0112-path-sum) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0547-number-of-provinces](https://github.com/CoderPrakhar/LEETCODE/tree/master/0547-number-of-provinces) |
 | [0623-add-one-row-to-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0623-add-one-row-to-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/CoderPrakhar/LEETCODE/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0662-maximum-width-of-binary-tree) |
@@ -477,4 +479,12 @@
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/CoderPrakhar/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/CoderPrakhar/LEETCODE/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/CoderPrakhar/LEETCODE/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
