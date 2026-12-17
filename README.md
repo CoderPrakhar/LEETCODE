@@ -20,6 +20,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/CoderPrakhar/LEETCODE/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/CoderPrakhar/LEETCODE/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/CoderPrakhar/LEETCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0200-number-of-islands](https://github.com/CoderPrakhar/LEETCODE/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/CoderPrakhar/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0216-combination-sum-iii](https://github.com/CoderPrakhar/LEETCODE/tree/master/0216-combination-sum-iii) |
 | [0238-product-of-array-except-self](https://github.com/CoderPrakhar/LEETCODE/tree/master/0238-product-of-array-except-self) |
@@ -68,6 +69,7 @@
 | [0101-symmetric-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/CoderPrakhar/LEETCODE/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/CoderPrakhar/LEETCODE/tree/master/0113-path-sum-ii) |
+| [0200-number-of-islands](https://github.com/CoderPrakhar/LEETCODE/tree/master/0200-number-of-islands) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/CoderPrakhar/LEETCODE/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -89,6 +91,7 @@
 | ------- |
 | [0101-symmetric-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/CoderPrakhar/LEETCODE/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/CoderPrakhar/LEETCODE/tree/master/0200-number-of-islands) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0547-number-of-provinces](https://github.com/CoderPrakhar/LEETCODE/tree/master/0547-number-of-provinces) |
 | [0623-add-one-row-to-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0623-add-one-row-to-tree) |
@@ -106,6 +109,7 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/CoderPrakhar/LEETCODE/tree/master/0037-sudoku-solver) |
+| [0200-number-of-islands](https://github.com/CoderPrakhar/LEETCODE/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/CoderPrakhar/LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
 | [1901-find-a-peak-element-ii](https://github.com/CoderPrakhar/LEETCODE/tree/master/1901-find-a-peak-element-ii) |
 | [2596-check-knight-tour-configuration](https://github.com/CoderPrakhar/LEETCODE/tree/master/2596-check-knight-tour-configuration) |
@@ -482,6 +486,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/CoderPrakhar/LEETCODE/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/CoderPrakhar/LEETCODE/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
