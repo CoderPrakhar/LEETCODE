@@ -43,6 +43,7 @@
 | [0896-monotonic-array](https://github.com/CoderPrakhar/LEETCODE/tree/master/0896-monotonic-array) |
 | [0904-fruit-into-baskets](https://github.com/CoderPrakhar/LEETCODE/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/CoderPrakhar/LEETCODE/tree/master/0930-binary-subarrays-with-sum) |
+| [0994-rotting-oranges](https://github.com/CoderPrakhar/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/CoderPrakhar/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/CoderPrakhar/LEETCODE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1051-height-checker](https://github.com/CoderPrakhar/LEETCODE/tree/master/1051-height-checker) |
@@ -102,6 +103,7 @@
 | [0733-flood-fill](https://github.com/CoderPrakhar/LEETCODE/tree/master/0733-flood-fill) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [0994-rotting-oranges](https://github.com/CoderPrakhar/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/CoderPrakhar/LEETCODE/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1609-even-odd-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/1609-even-odd-tree) |
@@ -115,6 +117,7 @@
 | [0200-number-of-islands](https://github.com/CoderPrakhar/LEETCODE/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/CoderPrakhar/LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
 | [0733-flood-fill](https://github.com/CoderPrakhar/LEETCODE/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/CoderPrakhar/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1901-find-a-peak-element-ii](https://github.com/CoderPrakhar/LEETCODE/tree/master/1901-find-a-peak-element-ii) |
 | [2596-check-knight-tour-configuration](https://github.com/CoderPrakhar/LEETCODE/tree/master/2596-check-knight-tour-configuration) |
 | [2643-row-with-maximum-ones](https://github.com/CoderPrakhar/LEETCODE/tree/master/2643-row-with-maximum-ones) |
