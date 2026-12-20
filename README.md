@@ -286,6 +286,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/CoderPrakhar/LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/CoderPrakhar/LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/CoderPrakhar/LEETCODE/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [2235-add-two-integers](https://github.com/CoderPrakhar/LEETCODE/tree/master/2235-add-two-integers) |
 ## Sliding Window
 |  |
 | ------- |
