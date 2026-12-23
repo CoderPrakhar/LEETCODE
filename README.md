@@ -32,6 +32,7 @@
 | [0496-next-greater-element-i](https://github.com/CoderPrakhar/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/CoderPrakhar/LEETCODE/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/CoderPrakhar/LEETCODE/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/CoderPrakhar/LEETCODE/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/CoderPrakhar/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/CoderPrakhar/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/CoderPrakhar/LEETCODE/tree/master/0704-binary-search) |
@@ -98,6 +99,7 @@
 | [0200-number-of-islands](https://github.com/CoderPrakhar/LEETCODE/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/CoderPrakhar/LEETCODE/tree/master/0207-course-schedule) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0542-01-matrix](https://github.com/CoderPrakhar/LEETCODE/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/CoderPrakhar/LEETCODE/tree/master/0547-number-of-provinces) |
 | [0623-add-one-row-to-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0623-add-one-row-to-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/CoderPrakhar/LEETCODE/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -118,6 +120,7 @@
 | [0037-sudoku-solver](https://github.com/CoderPrakhar/LEETCODE/tree/master/0037-sudoku-solver) |
 | [0200-number-of-islands](https://github.com/CoderPrakhar/LEETCODE/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/CoderPrakhar/LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
+| [0542-01-matrix](https://github.com/CoderPrakhar/LEETCODE/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/CoderPrakhar/LEETCODE/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/CoderPrakhar/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1901-find-a-peak-element-ii](https://github.com/CoderPrakhar/LEETCODE/tree/master/1901-find-a-peak-element-ii) |
@@ -343,6 +346,7 @@
 | [0131-palindrome-partitioning](https://github.com/CoderPrakhar/LEETCODE/tree/master/0131-palindrome-partitioning) |
 | [0410-split-array-largest-sum](https://github.com/CoderPrakhar/LEETCODE/tree/master/0410-split-array-largest-sum) |
 | [0494-target-sum](https://github.com/CoderPrakhar/LEETCODE/tree/master/0494-target-sum) |
+| [0542-01-matrix](https://github.com/CoderPrakhar/LEETCODE/tree/master/0542-01-matrix) |
 ## Knapsack Problem
 |  |
 | ------- |
