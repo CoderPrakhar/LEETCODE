@@ -48,6 +48,7 @@
 | [0994-rotting-oranges](https://github.com/CoderPrakhar/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/CoderPrakhar/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/CoderPrakhar/LEETCODE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1020-number-of-enclaves](https://github.com/CoderPrakhar/LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1051-height-checker](https://github.com/CoderPrakhar/LEETCODE/tree/master/1051-height-checker) |
 | [1248-count-number-of-nice-subarrays](https://github.com/CoderPrakhar/LEETCODE/tree/master/1248-count-number-of-nice-subarrays) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/CoderPrakhar/LEETCODE/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -87,6 +88,7 @@
 | [0733-flood-fill](https://github.com/CoderPrakhar/LEETCODE/tree/master/0733-flood-fill) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/CoderPrakhar/LEETCODE/tree/master/0988-smallest-string-starting-from-leaf) |
+| [1020-number-of-enclaves](https://github.com/CoderPrakhar/LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/CoderPrakhar/LEETCODE/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/1339-maximum-product-of-splitted-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -111,6 +113,7 @@
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/CoderPrakhar/LEETCODE/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/CoderPrakhar/LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/CoderPrakhar/LEETCODE/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1609-even-odd-tree](https://github.com/CoderPrakhar/LEETCODE/tree/master/1609-even-odd-tree) |
@@ -127,6 +130,7 @@
 | [0542-01-matrix](https://github.com/CoderPrakhar/LEETCODE/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/CoderPrakhar/LEETCODE/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/CoderPrakhar/LEETCODE/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/CoderPrakhar/LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1901-find-a-peak-element-ii](https://github.com/CoderPrakhar/LEETCODE/tree/master/1901-find-a-peak-element-ii) |
 | [2596-check-knight-tour-configuration](https://github.com/CoderPrakhar/LEETCODE/tree/master/2596-check-knight-tour-configuration) |
 | [2643-row-with-maximum-ones](https://github.com/CoderPrakhar/LEETCODE/tree/master/2643-row-with-maximum-ones) |
@@ -509,6 +513,7 @@
 | [0130-surrounded-regions](https://github.com/CoderPrakhar/LEETCODE/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/CoderPrakhar/LEETCODE/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/CoderPrakhar/LEETCODE/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/CoderPrakhar/LEETCODE/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
