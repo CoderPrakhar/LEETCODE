@@ -66,6 +66,7 @@
 | [2104-sum-of-subarray-ranges](https://github.com/CoderPrakhar/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
 | [2596-check-knight-tour-configuration](https://github.com/CoderPrakhar/LEETCODE/tree/master/2596-check-knight-tour-configuration) |
 | [2643-row-with-maximum-ones](https://github.com/CoderPrakhar/LEETCODE/tree/master/2643-row-with-maximum-ones) |
+| [3842-toggle-light-bulbs](https://github.com/CoderPrakhar/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -139,6 +140,7 @@
 | ------- |
 | [1929-concatenation-of-array](https://github.com/CoderPrakhar/LEETCODE/tree/master/1929-concatenation-of-array) |
 | [2596-check-knight-tour-configuration](https://github.com/CoderPrakhar/LEETCODE/tree/master/2596-check-knight-tour-configuration) |
+| [3842-toggle-light-bulbs](https://github.com/CoderPrakhar/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
@@ -274,6 +276,7 @@
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/CoderPrakhar/LEETCODE/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1512-number-of-good-pairs](https://github.com/CoderPrakhar/LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/CoderPrakhar/LEETCODE/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [3842-toggle-light-bulbs](https://github.com/CoderPrakhar/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -331,6 +334,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/CoderPrakhar/LEETCODE/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/CoderPrakhar/LEETCODE/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1552-magnetic-force-between-two-balls](https://github.com/CoderPrakhar/LEETCODE/tree/master/1552-magnetic-force-between-two-balls) |
+| [3842-toggle-light-bulbs](https://github.com/CoderPrakhar/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
