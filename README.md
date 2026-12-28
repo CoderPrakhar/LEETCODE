@@ -140,6 +140,7 @@
 ## Simulation
 |  |
 | ------- |
+| [1518-water-bottles](https://github.com/CoderPrakhar/LEETCODE/tree/master/1518-water-bottles) |
 | [1929-concatenation-of-array](https://github.com/CoderPrakhar/LEETCODE/tree/master/1929-concatenation-of-array) |
 | [2596-check-knight-tour-configuration](https://github.com/CoderPrakhar/LEETCODE/tree/master/2596-check-knight-tour-configuration) |
 | [3842-toggle-light-bulbs](https://github.com/CoderPrakhar/LEETCODE/tree/master/3842-toggle-light-bulbs) |
@@ -301,6 +302,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/CoderPrakhar/LEETCODE/tree/master/1248-count-number-of-nice-subarrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/CoderPrakhar/LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/CoderPrakhar/LEETCODE/tree/master/1512-number-of-good-pairs) |
+| [1518-water-bottles](https://github.com/CoderPrakhar/LEETCODE/tree/master/1518-water-bottles) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/CoderPrakhar/LEETCODE/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/CoderPrakhar/LEETCODE/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/CoderPrakhar/LEETCODE/tree/master/1716-calculate-money-in-leetcode-bank) |
