@@ -242,6 +242,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/CoderPrakhar/LEETCODE/tree/master/0021-merge-two-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/CoderPrakhar/LEETCODE/tree/master/0025-reverse-nodes-in-k-group) |
 | [0060-permutation-sequence](https://github.com/CoderPrakhar/LEETCODE/tree/master/0060-permutation-sequence) |
+| [0326-power-of-three](https://github.com/CoderPrakhar/LEETCODE/tree/master/0326-power-of-three) |
 ## Two Pointers
 |  |
 | ------- |
@@ -299,6 +300,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/CoderPrakhar/LEETCODE/tree/master/0002-add-two-numbers) |
 | [0060-permutation-sequence](https://github.com/CoderPrakhar/LEETCODE/tree/master/0060-permutation-sequence) |
+| [0326-power-of-three](https://github.com/CoderPrakhar/LEETCODE/tree/master/0326-power-of-three) |
 | [1248-count-number-of-nice-subarrays](https://github.com/CoderPrakhar/LEETCODE/tree/master/1248-count-number-of-nice-subarrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/CoderPrakhar/LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/CoderPrakhar/LEETCODE/tree/master/1512-number-of-good-pairs) |
