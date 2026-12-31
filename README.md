@@ -311,6 +311,7 @@
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/CoderPrakhar/LEETCODE/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/CoderPrakhar/LEETCODE/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [2235-add-two-integers](https://github.com/CoderPrakhar/LEETCODE/tree/master/2235-add-two-integers) |
+| [2652-sum-multiples](https://github.com/CoderPrakhar/LEETCODE/tree/master/2652-sum-multiples) |
 ## Sliding Window
 |  |
 | ------- |
